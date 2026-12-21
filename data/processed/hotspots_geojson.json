@@ -1,0 +1,798 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "method": "DBSCAN (Haversine metric)",
+    "eps_km": 0.75,
+    "min_samples": 18,
+    "total_severe_points_analyzed": 24956,
+    "total_clusters_found": 23,
+    "crs": "EPSG:4326",
+    "coordinate_source": "Official UK DfT STATS19 2023 (real GPS coordinates)"
+  },
+  "hotspots": [
+    {
+      "cluster_id": 1,
+      "latitude": 51.509532,
+      "longitude": -0.12042,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 21.5,
+      "total_severe": 620,
+      "serious_count": 614,
+      "fatal_count": 6,
+      "risk_score": 100.0
+    },
+    {
+      "cluster_id": 0,
+      "latitude": 51.482482,
+      "longitude": -0.181447,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 22.3,
+      "total_severe": 180,
+      "serious_count": 175,
+      "fatal_count": 5,
+      "risk_score": 100.0
+    },
+    {
+      "cluster_id": 5,
+      "latitude": 51.465938,
+      "longitude": -0.125842,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 23.7,
+      "total_severe": 75,
+      "serious_count": 70,
+      "fatal_count": 5,
+      "risk_score": 100.0
+    },
+    {
+      "cluster_id": 6,
+      "latitude": 55.860669,
+      "longitude": -4.256827,
+      "region": "Scotland",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 29.1,
+      "total_severe": 43,
+      "serious_count": 39,
+      "fatal_count": 4,
+      "risk_score": 82.5
+    },
+    {
+      "cluster_id": 8,
+      "latitude": 51.475553,
+      "longitude": -0.064522,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 24.3,
+      "total_severe": 42,
+      "serious_count": 40,
+      "fatal_count": 2,
+      "risk_score": 72.0
+    },
+    {
+      "cluster_id": 18,
+      "latitude": 51.432122,
+      "longitude": -0.130253,
+      "region": "Greater London",
+      "dominant_road_type": "Dual Carriageway",
+      "avg_speed_limit_mph": 24.0,
+      "total_severe": 30,
+      "serious_count": 28,
+      "fatal_count": 2,
+      "risk_score": 54.0
+    },
+    {
+      "cluster_id": 14,
+      "latitude": 52.956314,
+      "longitude": -1.14777,
+      "region": "East Midlands",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 25.2,
+      "total_severe": 29,
+      "serious_count": 27,
+      "fatal_count": 2,
+      "risk_score": 52.5
+    },
+    {
+      "cluster_id": 12,
+      "latitude": 51.509332,
+      "longitude": -0.007453,
+      "region": "Greater London",
+      "dominant_road_type": "Dual Carriageway",
+      "avg_speed_limit_mph": 32.0,
+      "total_severe": 15,
+      "serious_count": 13,
+      "fatal_count": 2,
+      "risk_score": 31.5
+    },
+    {
+      "cluster_id": 7,
+      "latitude": 50.82649,
+      "longitude": -0.140825,
+      "region": "South East",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 24.1,
+      "total_severe": 54,
+      "serious_count": 53,
+      "fatal_count": 1,
+      "risk_score": 85.5
+    },
+    {
+      "cluster_id": 2,
+      "latitude": 53.376962,
+      "longitude": -1.47404,
+      "region": "Yorkshire & Humber",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 30.0,
+      "total_severe": 52,
+      "serious_count": 51,
+      "fatal_count": 1,
+      "risk_score": 82.5
+    },
+    {
+      "cluster_id": 15,
+      "latitude": 51.541394,
+      "longitude": -0.076914,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 20.9,
+      "total_severe": 33,
+      "serious_count": 32,
+      "fatal_count": 1,
+      "risk_score": 54.0
+    },
+    {
+      "cluster_id": 11,
+      "latitude": 51.514525,
+      "longitude": -0.032185,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 24.5,
+      "total_severe": 31,
+      "serious_count": 30,
+      "fatal_count": 1,
+      "risk_score": 51.0
+    },
+    {
+      "cluster_id": 13,
+      "latitude": 53.799385,
+      "longitude": -1.542155,
+      "region": "Yorkshire & Humber",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 27.3,
+      "total_severe": 26,
+      "serious_count": 25,
+      "fatal_count": 1,
+      "risk_score": 43.5
+    },
+    {
+      "cluster_id": 16,
+      "latitude": 53.479242,
+      "longitude": -2.23711,
+      "region": "North West",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 28.2,
+      "total_severe": 22,
+      "serious_count": 21,
+      "fatal_count": 1,
+      "risk_score": 37.5
+    },
+    {
+      "cluster_id": 4,
+      "latitude": 51.501983,
+      "longitude": -0.222131,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 21.9,
+      "total_severe": 54,
+      "serious_count": 54,
+      "fatal_count": 0,
+      "risk_score": 81.0
+    },
+    {
+      "cluster_id": 9,
+      "latitude": 51.592168,
+      "longitude": -0.069719,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 22.1,
+      "total_severe": 33,
+      "serious_count": 33,
+      "fatal_count": 0,
+      "risk_score": 49.5
+    },
+    {
+      "cluster_id": 3,
+      "latitude": 54.970561,
+      "longitude": -1.612474,
+      "region": "North East",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 28.2,
+      "total_severe": 28,
+      "serious_count": 28,
+      "fatal_count": 0,
+      "risk_score": 42.0
+    },
+    {
+      "cluster_id": 19,
+      "latitude": 51.387664,
+      "longitude": -0.114789,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 24.2,
+      "total_severe": 19,
+      "serious_count": 19,
+      "fatal_count": 0,
+      "risk_score": 28.5
+    },
+    {
+      "cluster_id": 17,
+      "latitude": 53.800282,
+      "longitude": -3.051481,
+      "region": "North West",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 28.3,
+      "total_severe": 18,
+      "serious_count": 18,
+      "fatal_count": 0,
+      "risk_score": 27.0
+    },
+    {
+      "cluster_id": 20,
+      "latitude": 51.403706,
+      "longitude": -0.166707,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 21.1,
+      "total_severe": 18,
+      "serious_count": 18,
+      "fatal_count": 0,
+      "risk_score": 27.0
+    },
+    {
+      "cluster_id": 21,
+      "latitude": 52.956431,
+      "longitude": -1.172717,
+      "region": "East Midlands",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 28.3,
+      "total_severe": 18,
+      "serious_count": 18,
+      "fatal_count": 0,
+      "risk_score": 27.0
+    },
+    {
+      "cluster_id": 22,
+      "latitude": 53.761351,
+      "longitude": -2.698466,
+      "region": "North West",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 28.3,
+      "total_severe": 18,
+      "serious_count": 18,
+      "fatal_count": 0,
+      "risk_score": 27.0
+    },
+    {
+      "cluster_id": 10,
+      "latitude": 51.575556,
+      "longitude": -0.073823,
+      "region": "Greater London",
+      "dominant_road_type": "Single Carriageway",
+      "avg_speed_limit_mph": 21.7,
+      "total_severe": 12,
+      "serious_count": 12,
+      "fatal_count": 0,
+      "risk_score": 18.0
+    }
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.181447,
+          51.482482
+        ]
+      },
+      "properties": {
+        "cluster_id": 0,
+        "latitude": 51.482482,
+        "longitude": -0.181447,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 22.3,
+        "total_severe": 180,
+        "serious_count": 175,
+        "fatal_count": 5,
+        "risk_score": 100.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12042,
+          51.509532
+        ]
+      },
+      "properties": {
+        "cluster_id": 1,
+        "latitude": 51.509532,
+        "longitude": -0.12042,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 21.5,
+        "total_severe": 620,
+        "serious_count": 614,
+        "fatal_count": 6,
+        "risk_score": 100.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.47404,
+          53.376962
+        ]
+      },
+      "properties": {
+        "cluster_id": 2,
+        "latitude": 53.376962,
+        "longitude": -1.47404,
+        "region": "Yorkshire & Humber",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 30.0,
+        "total_severe": 52,
+        "serious_count": 51,
+        "fatal_count": 1,
+        "risk_score": 82.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.612474,
+          54.970561
+        ]
+      },
+      "properties": {
+        "cluster_id": 3,
+        "latitude": 54.970561,
+        "longitude": -1.612474,
+        "region": "North East",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 28.2,
+        "total_severe": 28,
+        "serious_count": 28,
+        "fatal_count": 0,
+        "risk_score": 42.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.222131,
+          51.501983
+        ]
+      },
+      "properties": {
+        "cluster_id": 4,
+        "latitude": 51.501983,
+        "longitude": -0.222131,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 21.9,
+        "total_severe": 54,
+        "serious_count": 54,
+        "fatal_count": 0,
+        "risk_score": 81.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.125842,
+          51.465938
+        ]
+      },
+      "properties": {
+        "cluster_id": 5,
+        "latitude": 51.465938,
+        "longitude": -0.125842,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 23.7,
+        "total_severe": 75,
+        "serious_count": 70,
+        "fatal_count": 5,
+        "risk_score": 100.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.256827,
+          55.860669
+        ]
+      },
+      "properties": {
+        "cluster_id": 6,
+        "latitude": 55.860669,
+        "longitude": -4.256827,
+        "region": "Scotland",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 29.1,
+        "total_severe": 43,
+        "serious_count": 39,
+        "fatal_count": 4,
+        "risk_score": 82.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.140825,
+          50.82649
+        ]
+      },
+      "properties": {
+        "cluster_id": 7,
+        "latitude": 50.82649,
+        "longitude": -0.140825,
+        "region": "South East",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 24.1,
+        "total_severe": 54,
+        "serious_count": 53,
+        "fatal_count": 1,
+        "risk_score": 85.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.064522,
+          51.475553
+        ]
+      },
+      "properties": {
+        "cluster_id": 8,
+        "latitude": 51.475553,
+        "longitude": -0.064522,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 24.3,
+        "total_severe": 42,
+        "serious_count": 40,
+        "fatal_count": 2,
+        "risk_score": 72.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.069719,
+          51.592168
+        ]
+      },
+      "properties": {
+        "cluster_id": 9,
+        "latitude": 51.592168,
+        "longitude": -0.069719,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 22.1,
+        "total_severe": 33,
+        "serious_count": 33,
+        "fatal_count": 0,
+        "risk_score": 49.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.073823,
+          51.575556
+        ]
+      },
+      "properties": {
+        "cluster_id": 10,
+        "latitude": 51.575556,
+        "longitude": -0.073823,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 21.7,
+        "total_severe": 12,
+        "serious_count": 12,
+        "fatal_count": 0,
+        "risk_score": 18.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.032185,
+          51.514525
+        ]
+      },
+      "properties": {
+        "cluster_id": 11,
+        "latitude": 51.514525,
+        "longitude": -0.032185,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 24.5,
+        "total_severe": 31,
+        "serious_count": 30,
+        "fatal_count": 1,
+        "risk_score": 51.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.007453,
+          51.509332
+        ]
+      },
+      "properties": {
+        "cluster_id": 12,
+        "latitude": 51.509332,
+        "longitude": -0.007453,
+        "region": "Greater London",
+        "dominant_road_type": "Dual Carriageway",
+        "avg_speed_limit_mph": 32.0,
+        "total_severe": 15,
+        "serious_count": 13,
+        "fatal_count": 2,
+        "risk_score": 31.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.542155,
+          53.799385
+        ]
+      },
+      "properties": {
+        "cluster_id": 13,
+        "latitude": 53.799385,
+        "longitude": -1.542155,
+        "region": "Yorkshire & Humber",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 27.3,
+        "total_severe": 26,
+        "serious_count": 25,
+        "fatal_count": 1,
+        "risk_score": 43.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.14777,
+          52.956314
+        ]
+      },
+      "properties": {
+        "cluster_id": 14,
+        "latitude": 52.956314,
+        "longitude": -1.14777,
+        "region": "East Midlands",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 25.2,
+        "total_severe": 29,
+        "serious_count": 27,
+        "fatal_count": 2,
+        "risk_score": 52.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076914,
+          51.541394
+        ]
+      },
+      "properties": {
+        "cluster_id": 15,
+        "latitude": 51.541394,
+        "longitude": -0.076914,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 20.9,
+        "total_severe": 33,
+        "serious_count": 32,
+        "fatal_count": 1,
+        "risk_score": 54.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.23711,
+          53.479242
+        ]
+      },
+      "properties": {
+        "cluster_id": 16,
+        "latitude": 53.479242,
+        "longitude": -2.23711,
+        "region": "North West",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 28.2,
+        "total_severe": 22,
+        "serious_count": 21,
+        "fatal_count": 1,
+        "risk_score": 37.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.051481,
+          53.800282
+        ]
+      },
+      "properties": {
+        "cluster_id": 17,
+        "latitude": 53.800282,
+        "longitude": -3.051481,
+        "region": "North West",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 28.3,
+        "total_severe": 18,
+        "serious_count": 18,
+        "fatal_count": 0,
+        "risk_score": 27.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.130253,
+          51.432122
+        ]
+      },
+      "properties": {
+        "cluster_id": 18,
+        "latitude": 51.432122,
+        "longitude": -0.130253,
+        "region": "Greater London",
+        "dominant_road_type": "Dual Carriageway",
+        "avg_speed_limit_mph": 24.0,
+        "total_severe": 30,
+        "serious_count": 28,
+        "fatal_count": 2,
+        "risk_score": 54.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.114789,
+          51.387664
+        ]
+      },
+      "properties": {
+        "cluster_id": 19,
+        "latitude": 51.387664,
+        "longitude": -0.114789,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 24.2,
+        "total_severe": 19,
+        "serious_count": 19,
+        "fatal_count": 0,
+        "risk_score": 28.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.166707,
+          51.403706
+        ]
+      },
+      "properties": {
+        "cluster_id": 20,
+        "latitude": 51.403706,
+        "longitude": -0.166707,
+        "region": "Greater London",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 21.1,
+        "total_severe": 18,
+        "serious_count": 18,
+        "fatal_count": 0,
+        "risk_score": 27.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.172717,
+          52.956431
+        ]
+      },
+      "properties": {
+        "cluster_id": 21,
+        "latitude": 52.956431,
+        "longitude": -1.172717,
+        "region": "East Midlands",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 28.3,
+        "total_severe": 18,
+        "serious_count": 18,
+        "fatal_count": 0,
+        "risk_score": 27.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.698466,
+          53.761351
+        ]
+      },
+      "properties": {
+        "cluster_id": 22,
+        "latitude": 53.761351,
+        "longitude": -2.698466,
+        "region": "North West",
+        "dominant_road_type": "Single Carriageway",
+        "avg_speed_limit_mph": 28.3,
+        "total_severe": 18,
+        "serious_count": 18,
+        "fatal_count": 0,
+        "risk_score": 27.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1260 @@
+{
+  "kpis": {
+    "total_accidents": 104246,
+    "slight_count": 79290,
+    "serious_count": 23434,
+    "fatal_count": 1522,
+    "severe_rate_pct": 23.94,
+    "fatal_rate_pct": 1.46,
+    "total_casualties": 132964,
+    "avg_speed_limit_mph": 35.9,
+    "night_share_pct": 28.79,
+    "vulnerable_vehicle_pct": 16.53
+  },
+  "severity_breakdown": [
+    {
+      "severity": "Slight",
+      "count": 79290,
+      "pct": 76.06
+    },
+    {
+      "severity": "Serious",
+      "count": 23434,
+      "pct": 22.48
+    },
+    {
+      "severity": "Fatal",
+      "count": 1522,
+      "pct": 1.46
+    }
+  ],
+  "by_region": [
+    {
+      "label": "Greater London",
+      "total": 22914,
+      "slight": 19314,
+      "serious": 3499,
+      "fatal": 101,
+      "serious_or_fatal_rate": 15.71,
+      "fatal_rate": 0.44
+    },
+    {
+      "label": "South East",
+      "total": 16469,
+      "slight": 12543,
+      "serious": 3737,
+      "fatal": 189,
+      "serious_or_fatal_rate": 23.84,
+      "fatal_rate": 1.15
+    },
+    {
+      "label": "Yorkshire & Humber",
+      "total": 9848,
+      "slight": 6993,
+      "serious": 2698,
+      "fatal": 157,
+      "serious_or_fatal_rate": 28.99,
+      "fatal_rate": 1.59
+    },
+    {
+      "label": "North West",
+      "total": 9817,
+      "slight": 7115,
+      "serious": 2552,
+      "fatal": 150,
+      "serious_or_fatal_rate": 27.52,
+      "fatal_rate": 1.53
+    },
+    {
+      "label": "East of England",
+      "total": 9752,
+      "slight": 7264,
+      "serious": 2328,
+      "fatal": 160,
+      "serious_or_fatal_rate": 25.51,
+      "fatal_rate": 1.64
+    },
+    {
+      "label": "South West",
+      "total": 8903,
+      "slight": 6997,
+      "serious": 1767,
+      "fatal": 139,
+      "serious_or_fatal_rate": 21.41,
+      "fatal_rate": 1.56
+    },
+    {
+      "label": "West Midlands",
+      "total": 8014,
+      "slight": 6075,
+      "serious": 1777,
+      "fatal": 162,
+      "serious_or_fatal_rate": 24.2,
+      "fatal_rate": 2.02
+    },
+    {
+      "label": "East Midlands",
+      "total": 7969,
+      "slight": 6068,
+      "serious": 1737,
+      "fatal": 164,
+      "serious_or_fatal_rate": 23.85,
+      "fatal_rate": 2.06
+    },
+    {
+      "label": "Scotland",
+      "total": 4232,
+      "slight": 2395,
+      "serious": 1688,
+      "fatal": 149,
+      "serious_or_fatal_rate": 43.41,
+      "fatal_rate": 3.52
+    },
+    {
+      "label": "Wales",
+      "total": 3250,
+      "slight": 2276,
+      "serious": 884,
+      "fatal": 90,
+      "serious_or_fatal_rate": 29.97,
+      "fatal_rate": 2.77
+    },
+    {
+      "label": "North East",
+      "total": 3078,
+      "slight": 2250,
+      "serious": 767,
+      "fatal": 61,
+      "serious_or_fatal_rate": 26.9,
+      "fatal_rate": 1.98
+    }
+  ],
+  "by_weather": [
+    {
+      "label": "Fine (No High Winds)",
+      "total": 82019,
+      "slight": 61965,
+      "serious": 18813,
+      "fatal": 1241,
+      "serious_or_fatal_rate": 24.45,
+      "fatal_rate": 1.51
+    },
+    {
+      "label": "Raining (No High Winds)",
+      "total": 12840,
+      "slight": 9723,
+      "serious": 2935,
+      "fatal": 182,
+      "serious_or_fatal_rate": 24.28,
+      "fatal_rate": 1.42
+    },
+    {
+      "label": "Unknown",
+      "total": 3334,
+      "slight": 2967,
+      "serious": 362,
+      "fatal": 5,
+      "serious_or_fatal_rate": 11.01,
+      "fatal_rate": 0.15
+    },
+    {
+      "label": "Other",
+      "total": 3081,
+      "slight": 2464,
+      "serious": 594,
+      "fatal": 23,
+      "serious_or_fatal_rate": 20.03,
+      "fatal_rate": 0.75
+    },
+    {
+      "label": "Raining + High Winds",
+      "total": 1224,
+      "slight": 899,
+      "serious": 293,
+      "fatal": 32,
+      "serious_or_fatal_rate": 26.55,
+      "fatal_rate": 2.61
+    },
+    {
+      "label": "Fine + High Winds",
+      "total": 977,
+      "slight": 683,
+      "serious": 270,
+      "fatal": 24,
+      "serious_or_fatal_rate": 30.09,
+      "fatal_rate": 2.46
+    },
+    {
+      "label": "Snowing (No High Winds)",
+      "total": 396,
+      "slight": 305,
+      "serious": 83,
+      "fatal": 8,
+      "serious_or_fatal_rate": 22.98,
+      "fatal_rate": 2.02
+    },
+    {
+      "label": "Fog or Mist",
+      "total": 333,
+      "slight": 254,
+      "serious": 72,
+      "fatal": 7,
+      "serious_or_fatal_rate": 23.72,
+      "fatal_rate": 2.1
+    },
+    {
+      "label": "Snowing + High Winds",
+      "total": 42,
+      "slight": 30,
+      "serious": 12,
+      "fatal": 0,
+      "serious_or_fatal_rate": 28.57,
+      "fatal_rate": 0.0
+    }
+  ],
+  "by_road_type": [
+    {
+      "label": "Single Carriageway",
+      "total": 75676,
+      "slight": 56258,
+      "serious": 18272,
+      "fatal": 1146,
+      "serious_or_fatal_rate": 25.66,
+      "fatal_rate": 1.51
+    },
+    {
+      "label": "Dual Carriageway",
+      "total": 15409,
+      "slight": 11877,
+      "serious": 3223,
+      "fatal": 309,
+      "serious_or_fatal_rate": 22.92,
+      "fatal_rate": 2.01
+    },
+    {
+      "label": "Roundabout",
+      "total": 5947,
+      "slight": 4916,
+      "serious": 999,
+      "fatal": 32,
+      "serious_or_fatal_rate": 17.34,
+      "fatal_rate": 0.54
+    },
+    {
+      "label": "Unknown",
+      "total": 3177,
+      "slight": 2929,
+      "serious": 243,
+      "fatal": 5,
+      "serious_or_fatal_rate": 7.81,
+      "fatal_rate": 0.16
+    },
+    {
+      "label": "One-way Street",
+      "total": 2236,
+      "slight": 1839,
+      "serious": 389,
+      "fatal": 8,
+      "serious_or_fatal_rate": 17.75,
+      "fatal_rate": 0.36
+    },
+    {
+      "label": "Slip Road",
+      "total": 1801,
+      "slight": 1471,
+      "serious": 308,
+      "fatal": 22,
+      "serious_or_fatal_rate": 18.32,
+      "fatal_rate": 1.22
+    }
+  ],
+  "by_road_class": [
+    {
+      "label": "A Road",
+      "total": 45868,
+      "slight": 34850,
+      "serious": 10192,
+      "fatal": 826,
+      "serious_or_fatal_rate": 24.02,
+      "fatal_rate": 1.8
+    },
+    {
+      "label": "Unclassified",
+      "total": 37311,
+      "slight": 28407,
+      "serious": 8551,
+      "fatal": 353,
+      "serious_or_fatal_rate": 23.86,
+      "fatal_rate": 0.95
+    },
+    {
+      "label": "B Road",
+      "total": 13114,
+      "slight": 9660,
+      "serious": 3243,
+      "fatal": 211,
+      "serious_or_fatal_rate": 26.34,
+      "fatal_rate": 1.61
+    },
+    {
+      "label": "C Road",
+      "total": 4596,
+      "slight": 3745,
+      "serious": 797,
+      "fatal": 54,
+      "serious_or_fatal_rate": 18.52,
+      "fatal_rate": 1.17
+    },
+    {
+      "label": "Motorway (M)",
+      "total": 3120,
+      "slight": 2451,
+      "serious": 595,
+      "fatal": 74,
+      "serious_or_fatal_rate": 21.44,
+      "fatal_rate": 2.37
+    },
+    {
+      "label": "A(M) Road",
+      "total": 237,
+      "slight": 177,
+      "serious": 56,
+      "fatal": 4,
+      "serious_or_fatal_rate": 25.32,
+      "fatal_rate": 1.69
+    }
+  ],
+  "by_road_surface": [
+    {
+      "label": "Dry",
+      "total": 72742,
+      "slight": 55178,
+      "serious": 16544,
+      "fatal": 1020,
+      "serious_or_fatal_rate": 24.15,
+      "fatal_rate": 1.4
+    },
+    {
+      "label": "Wet or Damp",
+      "total": 26942,
+      "slight": 20193,
+      "serious": 6277,
+      "fatal": 472,
+      "serious_or_fatal_rate": 25.05,
+      "fatal_rate": 1.75
+    },
+    {
+      "label": "Unknown",
+      "total": 2681,
+      "slight": 2489,
+      "serious": 192,
+      "fatal": 0,
+      "serious_or_fatal_rate": 7.16,
+      "fatal_rate": 0.0
+    },
+    {
+      "label": "Frost or Ice",
+      "total": 1461,
+      "slight": 1130,
+      "serious": 313,
+      "fatal": 18,
+      "serious_or_fatal_rate": 22.66,
+      "fatal_rate": 1.23
+    },
+    {
+      "label": "Snow",
+      "total": 241,
+      "slight": 178,
+      "serious": 59,
+      "fatal": 4,
+      "serious_or_fatal_rate": 26.14,
+      "fatal_rate": 1.66
+    },
+    {
+      "label": "Flood (>3cm)",
+      "total": 179,
+      "slight": 122,
+      "serious": 49,
+      "fatal": 8,
+      "serious_or_fatal_rate": 31.84,
+      "fatal_rate": 4.47
+    }
+  ],
+  "by_light": [
+    {
+      "label": "Daylight",
+      "total": 74234,
+      "slight": 57229,
+      "serious": 16116,
+      "fatal": 889,
+      "serious_or_fatal_rate": 22.91,
+      "fatal_rate": 1.2
+    },
+    {
+      "label": "Darkness - Lights Lit",
+      "total": 21999,
+      "slight": 16532,
+      "serious": 5128,
+      "fatal": 339,
+      "serious_or_fatal_rate": 24.85,
+      "fatal_rate": 1.54
+    },
+    {
+      "label": "Darkness - No Lighting",
+      "total": 5628,
+      "slight": 3691,
+      "serious": 1696,
+      "fatal": 241,
+      "serious_or_fatal_rate": 34.42,
+      "fatal_rate": 4.28
+    },
+    {
+      "label": "Darkness - Lighting Unknown",
+      "total": 1634,
+      "slight": 1297,
+      "serious": 302,
+      "fatal": 35,
+      "serious_or_fatal_rate": 20.62,
+      "fatal_rate": 2.14
+    },
+    {
+      "label": "Darkness - Lights Unlit",
+      "total": 751,
+      "slight": 541,
+      "serious": 192,
+      "fatal": 18,
+      "serious_or_fatal_rate": 27.96,
+      "fatal_rate": 2.4
+    }
+  ],
+  "by_vehicle": [
+    {
+      "label": "Car",
+      "total": 72490,
+      "slight": 56017,
+      "serious": 15488,
+      "fatal": 985,
+      "serious_or_fatal_rate": 22.72,
+      "fatal_rate": 1.36
+    },
+    {
+      "label": "Motorcycle",
+      "total": 11445,
+      "slight": 7920,
+      "serious": 3288,
+      "fatal": 237,
+      "serious_or_fatal_rate": 30.8,
+      "fatal_rate": 2.07
+    },
+    {
+      "label": "Goods Vehicle",
+      "total": 8486,
+      "slight": 6437,
+      "serious": 1863,
+      "fatal": 186,
+      "serious_or_fatal_rate": 24.15,
+      "fatal_rate": 2.19
+    },
+    {
+      "label": "Pedal Cycle",
+      "total": 5790,
+      "slight": 4383,
+      "serious": 1375,
+      "fatal": 32,
+      "serious_or_fatal_rate": 24.3,
+      "fatal_rate": 0.55
+    },
+    {
+      "label": "Bus / Minibus",
+      "total": 2438,
+      "slight": 1882,
+      "serious": 524,
+      "fatal": 32,
+      "serious_or_fatal_rate": 22.81,
+      "fatal_rate": 1.31
+    },
+    {
+      "label": "Taxi / Private Hire",
+      "total": 1899,
+      "slight": 1491,
+      "serious": 390,
+      "fatal": 18,
+      "serious_or_fatal_rate": 21.48,
+      "fatal_rate": 0.95
+    },
+    {
+      "label": "Other",
+      "total": 1698,
+      "slight": 1160,
+      "serious": 506,
+      "fatal": 32,
+      "serious_or_fatal_rate": 31.68,
+      "fatal_rate": 1.88
+    }
+  ],
+  "by_speed_limit": [
+    {
+      "label": "20.0",
+      "total": 17941,
+      "slight": 14643,
+      "serious": 3214,
+      "fatal": 84,
+      "serious_or_fatal_rate": 18.38,
+      "fatal_rate": 0.47
+    },
+    {
+      "label": "30.0",
+      "total": 54171,
+      "slight": 41918,
+      "serious": 11796,
+      "fatal": 457,
+      "serious_or_fatal_rate": 22.62,
+      "fatal_rate": 0.84
+    },
+    {
+      "label": "40.0",
+      "total": 9152,
+      "slight": 6762,
+      "serious": 2219,
+      "fatal": 171,
+      "serious_or_fatal_rate": 26.11,
+      "fatal_rate": 1.87
+    },
+    {
+      "label": "50.0",
+      "total": 4593,
+      "slight": 3278,
+      "serious": 1180,
+      "fatal": 135,
+      "serious_or_fatal_rate": 28.63,
+      "fatal_rate": 2.94
+    },
+    {
+      "label": "60.0",
+      "total": 12728,
+      "slight": 8382,
+      "serious": 3853,
+      "fatal": 493,
+      "serious_or_fatal_rate": 34.15,
+      "fatal_rate": 3.87
+    },
+    {
+      "label": "70.0",
+      "total": 5661,
+      "slight": 4307,
+      "serious": 1172,
+      "fatal": 182,
+      "serious_or_fatal_rate": 23.92,
+      "fatal_rate": 3.21
+    }
+  ],
+  "by_urban_rural": [
+    {
+      "label": "Urban",
+      "total": 70312,
+      "slight": 55247,
+      "serious": 14497,
+      "fatal": 568,
+      "serious_or_fatal_rate": 21.43,
+      "fatal_rate": 0.81
+    },
+    {
+      "label": "Rural",
+      "total": 33934,
+      "slight": 24043,
+      "serious": 8937,
+      "fatal": 954,
+      "serious_or_fatal_rate": 29.15,
+      "fatal_rate": 2.81
+    }
+  ],
+  "by_driver_age": [
+    {
+      "label": "26-35",
+      "total": 21788,
+      "slight": 17054,
+      "serious": 4444,
+      "fatal": 290,
+      "serious_or_fatal_rate": 21.73,
+      "fatal_rate": 1.33
+    },
+    {
+      "label": "36-45",
+      "total": 17152,
+      "slight": 13180,
+      "serious": 3741,
+      "fatal": 231,
+      "serious_or_fatal_rate": 23.16,
+      "fatal_rate": 1.35
+    },
+    {
+      "label": "46-55",
+      "total": 13351,
+      "slight": 10027,
+      "serious": 3112,
+      "fatal": 212,
+      "serious_or_fatal_rate": 24.9,
+      "fatal_rate": 1.59
+    },
+    {
+      "label": "Unknown",
+      "total": 13191,
+      "slight": 11088,
+      "serious": 2061,
+      "fatal": 42,
+      "serious_or_fatal_rate": 15.94,
+      "fatal_rate": 0.32
+    },
+    {
+      "label": "21-25",
+      "total": 10611,
+      "slight": 8032,
+      "serious": 2399,
+      "fatal": 180,
+      "serious_or_fatal_rate": 24.3,
+      "fatal_rate": 1.7
+    },
+    {
+      "label": "56-65",
+      "total": 10062,
+      "slight": 7248,
+      "serious": 2637,
+      "fatal": 177,
+      "serious_or_fatal_rate": 27.97,
+      "fatal_rate": 1.76
+    },
+    {
+      "label": "16-20",
+      "total": 8035,
+      "slight": 5746,
+      "serious": 2147,
+      "fatal": 142,
+      "serious_or_fatal_rate": 28.49,
+      "fatal_rate": 1.77
+    },
+    {
+      "label": "66-75",
+      "total": 4983,
+      "slight": 3470,
+      "serious": 1418,
+      "fatal": 95,
+      "serious_or_fatal_rate": 30.36,
+      "fatal_rate": 1.91
+    },
+    {
+      "label": "Over 75",
+      "total": 4359,
+      "slight": 2926,
+      "serious": 1286,
+      "fatal": 147,
+      "serious_or_fatal_rate": 32.87,
+      "fatal_rate": 3.37
+    },
+    {
+      "label": "11-15",
+      "total": 584,
+      "slight": 414,
+      "serious": 165,
+      "fatal": 5,
+      "serious_or_fatal_rate": 29.11,
+      "fatal_rate": 0.86
+    },
+    {
+      "label": "6-10",
+      "total": 117,
+      "slight": 93,
+      "serious": 23,
+      "fatal": 1,
+      "serious_or_fatal_rate": 20.51,
+      "fatal_rate": 0.85
+    },
+    {
+      "label": "0-5",
+      "total": 13,
+      "slight": 12,
+      "serious": 1,
+      "fatal": 0,
+      "serious_or_fatal_rate": 7.69,
+      "fatal_rate": 0.0
+    }
+  ],
+  "by_day_of_week": [
+    {
+      "label": "Monday",
+      "total": 14286,
+      "slight": 10981,
+      "serious": 3083,
+      "fatal": 222,
+      "serious_or_fatal_rate": 23.13,
+      "fatal_rate": 1.55
+    },
+    {
+      "label": "Tuesday",
+      "total": 15430,
+      "slight": 12001,
+      "serious": 3262,
+      "fatal": 167,
+      "serious_or_fatal_rate": 22.22,
+      "fatal_rate": 1.08
+    },
+    {
+      "label": "Wednesday",
+      "total": 15747,
+      "slight": 12081,
+      "serious": 3475,
+      "fatal": 191,
+      "serious_or_fatal_rate": 23.28,
+      "fatal_rate": 1.21
+    },
+    {
+      "label": "Thursday",
+      "total": 15788,
+      "slight": 12155,
+      "serious": 3409,
+      "fatal": 224,
+      "serious_or_fatal_rate": 23.01,
+      "fatal_rate": 1.42
+    },
+    {
+      "label": "Friday",
+      "total": 17116,
+      "slight": 13044,
+      "serious": 3810,
+      "fatal": 262,
+      "serious_or_fatal_rate": 23.79,
+      "fatal_rate": 1.53
+    },
+    {
+      "label": "Saturday",
+      "total": 14180,
+      "slight": 10472,
+      "serious": 3461,
+      "fatal": 247,
+      "serious_or_fatal_rate": 26.15,
+      "fatal_rate": 1.74
+    },
+    {
+      "label": "Sunday",
+      "total": 11699,
+      "slight": 8556,
+      "serious": 2934,
+      "fatal": 209,
+      "serious_or_fatal_rate": 26.87,
+      "fatal_rate": 1.79
+    }
+  ],
+  "by_hour": [
+    {
+      "label": "0",
+      "total": 1706,
+      "slight": 1199,
+      "serious": 457,
+      "fatal": 50,
+      "serious_or_fatal_rate": 29.72,
+      "fatal_rate": 2.93
+    },
+    {
+      "label": "1",
+      "total": 1221,
+      "slight": 884,
+      "serious": 309,
+      "fatal": 28,
+      "serious_or_fatal_rate": 27.6,
+      "fatal_rate": 2.29
+    },
+    {
+      "label": "2",
+      "total": 874,
+      "slight": 575,
+      "serious": 266,
+      "fatal": 33,
+      "serious_or_fatal_rate": 34.21,
+      "fatal_rate": 3.78
+    },
+    {
+      "label": "3",
+      "total": 704,
+      "slight": 489,
+      "serious": 187,
+      "fatal": 28,
+      "serious_or_fatal_rate": 30.54,
+      "fatal_rate": 3.98
+    },
+    {
+      "label": "4",
+      "total": 632,
+      "slight": 433,
+      "serious": 177,
+      "fatal": 22,
+      "serious_or_fatal_rate": 31.49,
+      "fatal_rate": 3.48
+    },
+    {
+      "label": "5",
+      "total": 1033,
+      "slight": 687,
+      "serious": 300,
+      "fatal": 46,
+      "serious_or_fatal_rate": 33.49,
+      "fatal_rate": 4.45
+    },
+    {
+      "label": "6",
+      "total": 1893,
+      "slight": 1414,
+      "serious": 442,
+      "fatal": 37,
+      "serious_or_fatal_rate": 25.3,
+      "fatal_rate": 1.95
+    },
+    {
+      "label": "7",
+      "total": 4206,
+      "slight": 3260,
+      "serious": 900,
+      "fatal": 46,
+      "serious_or_fatal_rate": 22.49,
+      "fatal_rate": 1.09
+    },
+    {
+      "label": "8",
+      "total": 6598,
+      "slight": 5339,
+      "serious": 1209,
+      "fatal": 50,
+      "serious_or_fatal_rate": 19.08,
+      "fatal_rate": 0.76
+    },
+    {
+      "label": "9",
+      "total": 4591,
+      "slight": 3606,
+      "serious": 930,
+      "fatal": 55,
+      "serious_or_fatal_rate": 21.46,
+      "fatal_rate": 1.2
+    },
+    {
+      "label": "10",
+      "total": 4575,
+      "slight": 3459,
+      "serious": 1066,
+      "fatal": 50,
+      "serious_or_fatal_rate": 24.39,
+      "fatal_rate": 1.09
+    },
+    {
+      "label": "11",
+      "total": 5205,
+      "slight": 4013,
+      "serious": 1104,
+      "fatal": 88,
+      "serious_or_fatal_rate": 22.9,
+      "fatal_rate": 1.69
+    },
+    {
+      "label": "12",
+      "total": 5877,
+      "slight": 4458,
+      "serious": 1339,
+      "fatal": 80,
+      "serious_or_fatal_rate": 24.14,
+      "fatal_rate": 1.36
+    },
+    {
+      "label": "13",
+      "total": 6125,
+      "slight": 4699,
+      "serious": 1348,
+      "fatal": 78,
+      "serious_or_fatal_rate": 23.28,
+      "fatal_rate": 1.27
+    },
+    {
+      "label": "14",
+      "total": 6560,
+      "slight": 4989,
+      "serious": 1479,
+      "fatal": 92,
+      "serious_or_fatal_rate": 23.95,
+      "fatal_rate": 1.4
+    },
+    {
+      "label": "15",
+      "total": 8587,
+      "slight": 6560,
+      "serious": 1933,
+      "fatal": 94,
+      "serious_or_fatal_rate": 23.61,
+      "fatal_rate": 1.09
+    },
+    {
+      "label": "16",
+      "total": 8679,
+      "slight": 6686,
+      "serious": 1898,
+      "fatal": 95,
+      "serious_or_fatal_rate": 22.96,
+      "fatal_rate": 1.09
+    },
+    {
+      "label": "17",
+      "total": 9212,
+      "slight": 7137,
+      "serious": 1963,
+      "fatal": 112,
+      "serious_or_fatal_rate": 22.52,
+      "fatal_rate": 1.22
+    },
+    {
+      "label": "18",
+      "total": 7385,
+      "slight": 5687,
+      "serious": 1615,
+      "fatal": 83,
+      "serious_or_fatal_rate": 22.99,
+      "fatal_rate": 1.12
+    },
+    {
+      "label": "19",
+      "total": 5552,
+      "slight": 4217,
+      "serious": 1255,
+      "fatal": 80,
+      "serious_or_fatal_rate": 24.05,
+      "fatal_rate": 1.44
+    },
+    {
+      "label": "20",
+      "total": 4148,
+      "slight": 3093,
+      "serious": 977,
+      "fatal": 78,
+      "serious_or_fatal_rate": 25.43,
+      "fatal_rate": 1.88
+    },
+    {
+      "label": "21",
+      "total": 3508,
+      "slight": 2555,
+      "serious": 881,
+      "fatal": 72,
+      "serious_or_fatal_rate": 27.17,
+      "fatal_rate": 2.05
+    },
+    {
+      "label": "22",
+      "total": 3047,
+      "slight": 2168,
+      "serious": 804,
+      "fatal": 75,
+      "serious_or_fatal_rate": 28.85,
+      "fatal_rate": 2.46
+    },
+    {
+      "label": "23",
+      "total": 2328,
+      "slight": 1683,
+      "serious": 595,
+      "fatal": 50,
+      "serious_or_fatal_rate": 27.71,
+      "fatal_rate": 2.15
+    }
+  ],
+  "by_month": [
+    {
+      "label": "1",
+      "total": 8752,
+      "slight": 6807,
+      "serious": 1825,
+      "fatal": 120,
+      "serious_or_fatal_rate": 22.22,
+      "fatal_rate": 1.37
+    },
+    {
+      "label": "2",
+      "total": 7558,
+      "slight": 5838,
+      "serious": 1624,
+      "fatal": 96,
+      "serious_or_fatal_rate": 22.76,
+      "fatal_rate": 1.27
+    },
+    {
+      "label": "3",
+      "total": 8183,
+      "slight": 6405,
+      "serious": 1674,
+      "fatal": 104,
+      "serious_or_fatal_rate": 21.73,
+      "fatal_rate": 1.27
+    },
+    {
+      "label": "4",
+      "total": 7749,
+      "slight": 5923,
+      "serious": 1722,
+      "fatal": 104,
+      "serious_or_fatal_rate": 23.56,
+      "fatal_rate": 1.34
+    },
+    {
+      "label": "5",
+      "total": 9074,
+      "slight": 6819,
+      "serious": 2109,
+      "fatal": 146,
+      "serious_or_fatal_rate": 24.85,
+      "fatal_rate": 1.61
+    },
+    {
+      "label": "6",
+      "total": 9748,
+      "slight": 7344,
+      "serious": 2272,
+      "fatal": 132,
+      "serious_or_fatal_rate": 24.66,
+      "fatal_rate": 1.35
+    },
+    {
+      "label": "7",
+      "total": 9159,
+      "slight": 6873,
+      "serious": 2160,
+      "fatal": 126,
+      "serious_or_fatal_rate": 24.96,
+      "fatal_rate": 1.38
+    },
+    {
+      "label": "8",
+      "total": 8417,
+      "slight": 6269,
+      "serious": 2001,
+      "fatal": 147,
+      "serious_or_fatal_rate": 25.52,
+      "fatal_rate": 1.75
+    },
+    {
+      "label": "9",
+      "total": 9017,
+      "slight": 6743,
+      "serious": 2128,
+      "fatal": 146,
+      "serious_or_fatal_rate": 25.22,
+      "fatal_rate": 1.62
+    },
+    {
+      "label": "10",
+      "total": 9142,
+      "slight": 6976,
+      "serious": 2045,
+      "fatal": 121,
+      "serious_or_fatal_rate": 23.69,
+      "fatal_rate": 1.32
+    },
+    {
+      "label": "11",
+      "total": 9160,
+      "slight": 6984,
+      "serious": 2050,
+      "fatal": 126,
+      "serious_or_fatal_rate": 23.76,
+      "fatal_rate": 1.38
+    },
+    {
+      "label": "12",
+      "total": 8287,
+      "slight": 6309,
+      "serious": 1824,
+      "fatal": 154,
+      "serious_or_fatal_rate": 23.87,
+      "fatal_rate": 1.86
+    }
+  ],
+  "correlation": {
+    "labels": [
+      "speed_limit_mph",
+      "number_of_vehicles",
+      "hour_of_day",
+      "month",
+      "vehicle_age_years",
+      "is_weekend",
+      "is_night",
+      "is_adverse_weather",
+      "is_slippery_surface",
+      "is_vulnerable_vehicle",
+      "high_speed_flag",
+      "severity_ordinal"
+    ],
+    "matrix": [
+      [
+        1.0,
+        0.089,
+        -0.047,
+        -0.0,
+        0.087,
+        0.03,
+        0.007,
+        0.062,
+        0.104,
+        -0.138,
+        0.877,
+        0.103
+      ],
+      [
+        0.089,
+        1.0,
+        0.01,
+        0.004,
+        -0.028,
+        -0.014,
+        -0.064,
+        -0.026,
+        -0.031,
+        -0.008,
+        0.044,
+        -0.067
+      ],
+      [
+        -0.047,
+        0.01,
+        1.0,
+        0.006,
+        0.013,
+        -0.012,
+        0.216,
+        0.006,
+        -0.022,
+        0.045,
+        -0.039,
+        -0.001
+      ],
+      [
+        -0.0,
+        0.004,
+        0.006,
+        1.0,
+        -0.026,
+        0.017,
+        0.061,
+        0.077,
+        0.085,
+        0.003,
+        0.003,
+        0.015
+      ],
+      [
+        0.087,
+        -0.028,
+        0.013,
+        -0.026,
+        1.0,
+        0.042,
+        0.023,
+        0.02,
+        0.034,
+        -0.123,
+        0.063,
+        0.04
+      ],
+      [
+        0.03,
+        -0.014,
+        -0.012,
+        0.017,
+        0.042,
+        1.0,
+        0.075,
+        0.004,
+        -0.006,
+        -0.008,
+        0.026,
+        0.035
+      ],
+      [
+        0.007,
+        -0.064,
+        0.216,
+        0.061,
+        0.023,
+        0.075,
+        1.0,
+        0.163,
+        0.229,
+        -0.04,
+        0.006,
+        0.044
+      ],
+      [
+        0.062,
+        -0.026,
+        0.006,
+        0.077,
+        0.02,
+        0.004,
+        0.163,
+        1.0,
+        0.62,
+        -0.049,
+        0.055,
+        0.009
+      ],
+      [
+        0.104,
+        -0.031,
+        -0.022,
+        0.085,
+        0.034,
+        -0.006,
+        0.229,
+        0.62,
+        1.0,
+        -0.07,
+        0.091,
+        0.017
+      ],
+      [
+        -0.138,
+        -0.008,
+        0.045,
+        0.003,
+        -0.123,
+        -0.008,
+        -0.04,
+        -0.049,
+        -0.07,
+        1.0,
+        -0.078,
+        0.045
+      ],
+      [
+        0.877,
+        0.044,
+        -0.039,
+        0.003,
+        0.063,
+        0.026,
+        0.006,
+        0.055,
+        0.091,
+        -0.078,
+        1.0,
+        0.092
+      ],
+      [
+        0.103,
+        -0.067,
+        -0.001,
+        0.015,
+        0.04,
+        0.035,
+        0.044,
+        0.009,
+        0.017,
+        0.045,
+        0.092,
+        1.0
+      ]
+    ]
+  }
+}

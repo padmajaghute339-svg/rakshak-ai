@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: rakshak-ai-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile.backend
+    plan: standard
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rakshak-postgres
+          property: connectionString
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+
+databases:
+  - name: rakshak-postgres
+    plan: free
+    databaseName: rakshak_db
+    user: rakshak_user

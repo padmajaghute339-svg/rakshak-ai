@@ -1,0 +1,435 @@
+{
+  "champion_model": "LightGBM",
+  "champion_family": "Ensemble (Boosting)",
+  "severity_classes": [
+    "Slight",
+    "Serious",
+    "Fatal"
+  ],
+  "full_dataset_rows": 104246,
+  "modeling_sample_rows": 30000,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "transformed_feature_count": 123,
+  "categorical_features": [
+    "region",
+    "day_of_week",
+    "road_class",
+    "road_type",
+    "junction_detail",
+    "junction_control",
+    "light_condition",
+    "weather_condition",
+    "road_surface",
+    "urban_or_rural",
+    "vehicle_category",
+    "vehicle_manoeuvre",
+    "driver_age_band",
+    "driver_sex",
+    "season"
+  ],
+  "numeric_features": [
+    "latitude",
+    "longitude",
+    "speed_limit_mph",
+    "number_of_vehicles",
+    "hour_of_day",
+    "month",
+    "vehicle_age_years",
+    "is_weekend",
+    "is_night",
+    "is_rush_hour",
+    "is_adverse_weather",
+    "is_slippery_surface",
+    "is_vulnerable_vehicle",
+    "high_speed_flag",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "excluded_leakage_columns": [
+    "number_of_casualties",
+    "did_police_officer_attend_scene_of_accident",
+    "enhanced_severity_collision",
+    "collision_injury_based",
+    "collision_adjusted_severity_serious",
+    "collision_adjusted_severity_slight"
+  ],
+  "categorical_options": {
+    "region": [
+      "East Midlands",
+      "East of England",
+      "Greater London",
+      "North East",
+      "North West",
+      "Scotland",
+      "South East",
+      "South West",
+      "Wales",
+      "West Midlands",
+      "Yorkshire & Humber"
+    ],
+    "day_of_week": [
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Sunday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "road_class": [
+      "A Road",
+      "A(M) Road",
+      "B Road",
+      "C Road",
+      "Motorway (M)",
+      "Unclassified"
+    ],
+    "road_type": [
+      "Dual Carriageway",
+      "One-way Street",
+      "Roundabout",
+      "Single Carriageway",
+      "Slip Road",
+      "Unknown"
+    ],
+    "junction_detail": [
+      "Crossroads",
+      "Not at Junction",
+      "Other Junction",
+      "Private Drive",
+      "T or Staggered Junction"
+    ],
+    "junction_control": [
+      "Authorised Person",
+      "Auto Traffic Signal",
+      "Give Way or Uncontrolled",
+      "Not at Junction",
+      "Stop Sign",
+      "Unknown"
+    ],
+    "light_condition": [
+      "Darkness - Lighting Unknown",
+      "Darkness - Lights Lit",
+      "Darkness - Lights Unlit",
+      "Darkness - No Lighting",
+      "Daylight"
+    ],
+    "weather_condition": [
+      "Fine (No High Winds)",
+      "Fine + High Winds",
+      "Fog or Mist",
+      "Other",
+      "Raining (No High Winds)",
+      "Raining + High Winds",
+      "Snowing (No High Winds)",
+      "Snowing + High Winds",
+      "Unknown"
+    ],
+    "road_surface": [
+      "Dry",
+      "Flood (>3cm)",
+      "Frost or Ice",
+      "Snow",
+      "Unknown",
+      "Wet or Damp"
+    ],
+    "urban_or_rural": [
+      "Rural",
+      "Urban"
+    ],
+    "vehicle_category": [
+      "Bus / Minibus",
+      "Car",
+      "Goods Vehicle",
+      "Motorcycle",
+      "Other",
+      "Pedal Cycle",
+      "Taxi / Private Hire"
+    ],
+    "vehicle_manoeuvre": [
+      "Changing Lane Left",
+      "Changing Lane Right",
+      "Going Ahead Other",
+      "Moving Off",
+      "Overtaking (Nearside)",
+      "Overtaking Moving (Offside)",
+      "Overtaking Static (Offside)",
+      "Parked",
+      "Reversing",
+      "Slowing or Stopping",
+      "Turning Left",
+      "Turning Right",
+      "U-turn",
+      "Waiting to Go",
+      "Waiting to Turn Left",
+      "Waiting to Turn Right"
+    ],
+    "driver_age_band": [
+      "0-5",
+      "11-15",
+      "16-20",
+      "21-25",
+      "26-35",
+      "36-45",
+      "46-55",
+      "56-65",
+      "6-10",
+      "66-75",
+      "Over 75",
+      "Unknown"
+    ],
+    "driver_sex": [
+      "Female",
+      "Male",
+      "Unknown"
+    ],
+    "season": [
+      "Autumn",
+      "Spring",
+      "Summer",
+      "Winter"
+    ]
+  },
+  "numeric_defaults": {
+    "latitude": 51.819,
+    "longitude": -1.0824,
+    "speed_limit_mph": 30.0,
+    "number_of_vehicles": 2.0,
+    "hour_of_day": 15.0,
+    "month": 7.0,
+    "vehicle_age_years": 8.0,
+    "is_weekend": 0.0,
+    "is_night": 0.0,
+    "is_rush_hour": 0.0,
+    "is_adverse_weather": 0.0,
+    "is_slippery_surface": 0.0,
+    "is_vulnerable_vehicle": 0.0,
+    "high_speed_flag": 0.0,
+    "hour_sin": -0.5,
+    "hour_cos": -0.5,
+    "month_sin": 0.0,
+    "month_cos": 0.0
+  },
+  "numeric_ranges": {
+    "latitude": {
+      "min": 49.9145,
+      "max": 60.2524
+    },
+    "longitude": {
+      "min": -7.4293,
+      "max": 1.756
+    },
+    "speed_limit_mph": {
+      "min": 20.0,
+      "max": 70.0
+    },
+    "number_of_vehicles": {
+      "min": 1.0,
+      "max": 17.0
+    },
+    "hour_of_day": {
+      "min": 0.0,
+      "max": 23.0
+    },
+    "month": {
+      "min": 1.0,
+      "max": 12.0
+    },
+    "vehicle_age_years": {
+      "min": 0.0,
+      "max": 50.0
+    },
+    "is_weekend": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "is_night": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "is_rush_hour": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "is_adverse_weather": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "is_slippery_surface": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "is_vulnerable_vehicle": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "high_speed_flag": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "hour_sin": {
+      "min": -1.0,
+      "max": 1.0
+    },
+    "hour_cos": {
+      "min": -1.0,
+      "max": 1.0
+    },
+    "month_sin": {
+      "min": -1.0,
+      "max": 1.0
+    },
+    "month_cos": {
+      "min": -1.0,
+      "max": 1.0
+    }
+  },
+  "class_weights_train": {
+    "Slight": 0.438,
+    "Serious": 1.483,
+    "Fatal": 22.857
+  },
+  "smote_train_rows": 27381,
+  "hyperparameter_tuning": {
+    "base_model": "LightGBM",
+    "best_params": {
+      "num_leaves": 31,
+      "n_estimators": 260,
+      "min_child_samples": 25,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+    },
+    "tuned_cv_macro_f1": 0.4152,
+    "tuned_test_macro_f1": 0.41,
+    "tuned_selection_score": 0.5468,
+    "improved": true
+  },
+  "feature_names": [
+    "latitude",
+    "longitude",
+    "speed_limit_mph",
+    "number_of_vehicles",
+    "hour_of_day",
+    "month",
+    "vehicle_age_years",
+    "is_weekend",
+    "is_night",
+    "is_rush_hour",
+    "is_adverse_weather",
+    "is_slippery_surface",
+    "is_vulnerable_vehicle",
+    "high_speed_flag",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "region_East Midlands",
+    "region_East of England",
+    "region_Greater London",
+    "region_North East",
+    "region_North West",
+    "region_Scotland",
+    "region_South East",
+    "region_South West",
+    "region_Wales",
+    "region_West Midlands",
+    "region_Yorkshire & Humber",
+    "day_of_week_Friday",
+    "day_of_week_Monday",
+    "day_of_week_Saturday",
+    "day_of_week_Sunday",
+    "day_of_week_Thursday",
+    "day_of_week_Tuesday",
+    "day_of_week_Wednesday",
+    "road_class_A Road",
+    "road_class_A(M) Road",
+    "road_class_B Road",
+    "road_class_C Road",
+    "road_class_Motorway (M)",
+    "road_class_Unclassified",
+    "road_type_Dual Carriageway",
+    "road_type_One-way Street",
+    "road_type_Roundabout",
+    "road_type_Single Carriageway",
+    "road_type_Slip Road",
+    "road_type_Unknown",
+    "junction_detail_Crossroads",
+    "junction_detail_Not at Junction",
+    "junction_detail_Other Junction",
+    "junction_detail_Private Drive",
+    "junction_detail_T or Staggered Junction",
+    "junction_control_Authorised Person",
+    "junction_control_Auto Traffic Signal",
+    "junction_control_Give Way or Uncontrolled",
+    "junction_control_Not at Junction",
+    "junction_control_Stop Sign",
+    "junction_control_Unknown",
+    "light_condition_Darkness - Lighting Unknown",
+    "light_condition_Darkness - Lights Lit",
+    "light_condition_Darkness - Lights Unlit",
+    "light_condition_Darkness - No Lighting",
+    "light_condition_Daylight",
+    "weather_condition_Fine (No High Winds)",
+    "weather_condition_Fine + High Winds",
+    "weather_condition_Fog or Mist",
+    "weather_condition_Other",
+    "weather_condition_Raining (No High Winds)",
+    "weather_condition_Raining + High Winds",
+    "weather_condition_Snowing (No High Winds)",
+    "weather_condition_Snowing + High Winds",
+    "weather_condition_Unknown",
+    "road_surface_Dry",
+    "road_surface_Flood (>3cm)",
+    "road_surface_Frost or Ice",
+    "road_surface_Snow",
+    "road_surface_Unknown",
+    "road_surface_Wet or Damp",
+    "urban_or_rural_Rural",
+    "urban_or_rural_Urban",
+    "vehicle_category_Bus / Minibus",
+    "vehicle_category_Car",
+    "vehicle_category_Goods Vehicle",
+    "vehicle_category_Motorcycle",
+    "vehicle_category_Other",
+    "vehicle_category_Pedal Cycle",
+    "vehicle_category_Taxi / Private Hire",
+    "vehicle_manoeuvre_Changing Lane Left",
+    "vehicle_manoeuvre_Changing Lane Right",
+    "vehicle_manoeuvre_Going Ahead Other",
+    "vehicle_manoeuvre_Moving Off",
+    "vehicle_manoeuvre_Overtaking (Nearside)",
+    "vehicle_manoeuvre_Overtaking Moving (Offside)",
+    "vehicle_manoeuvre_Overtaking Static (Offside)",
+    "vehicle_manoeuvre_Parked",
+    "vehicle_manoeuvre_Reversing",
+    "vehicle_manoeuvre_Slowing or Stopping",
+    "vehicle_manoeuvre_Turning Left",
+    "vehicle_manoeuvre_Turning Right",
+    "vehicle_manoeuvre_U-turn",
+    "vehicle_manoeuvre_Waiting to Go",
+    "vehicle_manoeuvre_Waiting to Turn Left",
+    "vehicle_manoeuvre_Waiting to Turn Right",
+    "driver_age_band_0-5",
+    "driver_age_band_11-15",
+    "driver_age_band_16-20",
+    "driver_age_band_21-25",
+    "driver_age_band_26-35",
+    "driver_age_band_36-45",
+    "driver_age_band_46-55",
+    "driver_age_band_56-65",
+    "driver_age_band_6-10",
+    "driver_age_band_66-75",
+    "driver_age_band_Over 75",
+    "driver_age_band_Unknown",
+    "driver_sex_Female",
+    "driver_sex_Male",
+    "driver_sex_Unknown",
+    "season_Autumn",
+    "season_Spring",
+    "season_Summer",
+    "season_Winter"
+  ]
+}

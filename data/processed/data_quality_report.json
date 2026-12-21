@@ -1,0 +1,120 @@
+{
+  "dataset_name": "UK DfT STATS19 Road Casualty Statistics (2023)",
+  "source_url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2023.csv",
+  "license": "Open Government Licence v3.0 (OGL)",
+  "raw_collision_rows": 104258,
+  "raw_collision_columns": 44,
+  "raw_vehicle_rows": 189815,
+  "cleaned_rows": 104246,
+  "cleaned_columns": 38,
+  "duplicates_removed": 0,
+  "invalid_geo_or_target_removed": 12,
+  "raw_missing_counts": {
+    "location_easting_osgr": 12,
+    "location_northing_osgr": 12,
+    "longitude": 12,
+    "latitude": 12
+  },
+  "raw_sentinel_minus1_counts": {
+    "speed_limit": 0,
+    "weather_conditions": 0,
+    "road_surface_conditions": 1064,
+    "light_conditions": 0,
+    "junction_control": 43795,
+    "urban_or_rural_area": 8
+  },
+  "excluded_leakage_columns": [
+    "number_of_casualties",
+    "did_police_officer_attend_scene_of_accident",
+    "enhanced_severity_collision",
+    "collision_injury_based",
+    "collision_adjusted_severity_serious",
+    "collision_adjusted_severity_slight"
+  ],
+  "post_cleaning_missing": 0,
+  "severity_distribution": {
+    "Slight": {
+      "count": 79290,
+      "percentage": 76.06
+    },
+    "Serious": {
+      "count": 23434,
+      "percentage": 22.48
+    },
+    "Fatal": {
+      "count": 1522,
+      "percentage": 1.46
+    }
+  },
+  "imbalance_ratio_majority_to_minority": 52.1,
+  "coordinate_bounds": {
+    "lat_min": 49.9145,
+    "lat_max": 60.2524,
+    "lon_min": -7.4293,
+    "lon_max": 1.756
+  },
+  "chi_square_tests": [
+    {
+      "feature": "urban_or_rural",
+      "chi2": 1141.62,
+      "dof": 2,
+      "p_value": 1.258e-248,
+      "cramers_v": 0.1046,
+      "significant_005": true
+    },
+    {
+      "feature": "road_type",
+      "chi2": 872.06,
+      "dof": 10,
+      "p_value": 6.561e-181,
+      "cramers_v": 0.0647,
+      "significant_005": true
+    },
+    {
+      "feature": "light_condition",
+      "chi2": 638.58,
+      "dof": 8,
+      "p_value": 1.18e-132,
+      "cramers_v": 0.0553,
+      "significant_005": true
+    },
+    {
+      "feature": "vehicle_category",
+      "chi2": 493.05,
+      "dof": 12,
+      "p_value": 6.685e-98,
+      "cramers_v": 0.0486,
+      "significant_005": true
+    },
+    {
+      "feature": "road_surface",
+      "chi2": 467.35,
+      "dof": 10,
+      "p_value": 4.149e-94,
+      "cramers_v": 0.0473,
+      "significant_005": true
+    },
+    {
+      "feature": "weather_condition",
+      "chi2": 397.28,
+      "dof": 16,
+      "p_value": 1.354e-74,
+      "cramers_v": 0.0437,
+      "significant_005": true
+    },
+    {
+      "feature": "day_of_week",
+      "chi2": 154.9,
+      "dof": 12,
+      "p_value": 5.729e-27,
+      "cramers_v": 0.0273,
+      "significant_005": true
+    }
+  ],
+  "date_range": {
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "regions_count": 11,
+  "total_casualties_recorded": 132964
+}

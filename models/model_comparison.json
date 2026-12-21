@@ -1,0 +1,614 @@
+{
+  "champion_model": "LightGBM",
+  "selection_criterion": "0.45 * Macro F1 + 0.30 * Severe ROC-AUC + 0.15 * Severe Recall + 0.10 * Weighted F1",
+  "full_dataset_rows": 104246,
+  "modeling_sample_rows": 30000,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "hyperparameter_tuning": {
+    "base_model": "LightGBM",
+    "best_params": {
+      "num_leaves": 31,
+      "n_estimators": 260,
+      "min_child_samples": 25,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+    },
+    "tuned_cv_macro_f1": 0.4152,
+    "tuned_test_macro_f1": 0.41,
+    "tuned_selection_score": 0.5468,
+    "improved": true
+  },
+  "models": [
+    {
+      "model_name": "LightGBM",
+      "model_family": "Ensemble (Boosting)",
+      "imbalance_strategy": "class_weight",
+      "cv_macro_f1_mean": 0.4152,
+      "cv_macro_f1_std": 0.0058,
+      "train_time_sec": 6.27,
+      "accuracy": 0.6078,
+      "balanced_accuracy": 0.4861,
+      "macro_f1": 0.41,
+      "weighted_f1": 0.6471,
+      "macro_precision": 0.4118,
+      "macro_recall": 0.4861,
+      "weighted_precision": 0.7179,
+      "weighted_recall": 0.6078,
+      "roc_auc_ovr": 0.7052,
+      "severe_or_fatal_roc_auc": 0.6802,
+      "severe_recall": 0.6235,
+      "log_loss": 0.78,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8443,
+          "recall": 0.643,
+          "f1_score": 0.73,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.3332,
+          "recall": 0.5085,
+          "f1_score": 0.4026,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0579,
+          "recall": 0.3068,
+          "f1_score": 0.0975,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          2934,
+          1327,
+          302
+        ],
+        [
+          526,
+          686,
+          137
+        ],
+        [
+          15,
+          46,
+          27
+        ]
+      ],
+      "selection_score": 0.5468,
+      "tuned": true
+    },
+    {
+      "model_name": "XGBoost",
+      "model_family": "Ensemble (Boosting)",
+      "imbalance_strategy": "sample_weight",
+      "cv_macro_f1_mean": 0.4154,
+      "cv_macro_f1_std": 0.0061,
+      "train_time_sec": 17.97,
+      "accuracy": 0.5962,
+      "balanced_accuracy": 0.4813,
+      "macro_f1": 0.3999,
+      "weighted_f1": 0.6404,
+      "macro_precision": 0.4069,
+      "macro_recall": 0.4813,
+      "weighted_precision": 0.7159,
+      "weighted_recall": 0.5962,
+      "roc_auc_ovr": 0.7057,
+      "severe_or_fatal_roc_auc": 0.6837,
+      "severe_recall": 0.6249,
+      "log_loss": 0.8014,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8434,
+          "recall": 0.6362,
+          "f1_score": 0.7253,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.3282,
+          "recall": 0.4781,
+          "f1_score": 0.3893,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0489,
+          "recall": 0.3295,
+          "f1_score": 0.0852,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          2903,
+          1276,
+          384
+        ],
+        [
+          524,
+          645,
+          180
+        ],
+        [
+          15,
+          44,
+          29
+        ]
+      ],
+      "selection_score": 0.5428
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "model_family": "Ensemble (Boosting)",
+      "imbalance_strategy": "sample_weight",
+      "cv_macro_f1_mean": 0.4032,
+      "cv_macro_f1_std": 0.0045,
+      "train_time_sec": 195.72,
+      "accuracy": 0.5768,
+      "balanced_accuracy": 0.497,
+      "macro_f1": 0.3919,
+      "weighted_f1": 0.629,
+      "macro_precision": 0.406,
+      "macro_recall": 0.497,
+      "weighted_precision": 0.7187,
+      "weighted_recall": 0.5768,
+      "roc_auc_ovr": 0.7031,
+      "severe_or_fatal_roc_auc": 0.6803,
+      "severe_recall": 0.6521,
+      "log_loss": 0.8449,
+      "per_class": {
+        "Slight": {
+          "precision": 0.849,
+          "recall": 0.616,
+          "f1_score": 0.714,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.322,
+          "recall": 0.4544,
+          "f1_score": 0.3769,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0471,
+          "recall": 0.4205,
+          "f1_score": 0.0848,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          2811,
+          1253,
+          499
+        ],
+        [
+          487,
+          613,
+          249
+        ],
+        [
+          13,
+          38,
+          37
+        ]
+      ],
+      "selection_score": 0.5412
+    },
+    {
+      "model_name": "CatBoost",
+      "model_family": "Ensemble (Boosting)",
+      "imbalance_strategy": "class_weight",
+      "cv_macro_f1_mean": 0.4157,
+      "cv_macro_f1_std": 0.0081,
+      "train_time_sec": 13.05,
+      "accuracy": 0.5882,
+      "balanced_accuracy": 0.4733,
+      "macro_f1": 0.3927,
+      "weighted_f1": 0.6338,
+      "macro_precision": 0.4014,
+      "macro_recall": 0.4733,
+      "weighted_precision": 0.7106,
+      "weighted_recall": 0.5882,
+      "roc_auc_ovr": 0.6953,
+      "severe_or_fatal_roc_auc": 0.673,
+      "severe_recall": 0.6166,
+      "log_loss": 0.8234,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8395,
+          "recall": 0.6314,
+          "f1_score": 0.7207,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.3181,
+          "recall": 0.4589,
+          "f1_score": 0.3757,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0466,
+          "recall": 0.3295,
+          "f1_score": 0.0817,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          2881,
+          1283,
+          399
+        ],
+        [
+          536,
+          619,
+          194
+        ],
+        [
+          15,
+          44,
+          29
+        ]
+      ],
+      "selection_score": 0.5345
+    },
+    {
+      "model_name": "Random Forest",
+      "model_family": "Ensemble (Bagging)",
+      "imbalance_strategy": "class_weight",
+      "cv_macro_f1_mean": 0.4179,
+      "cv_macro_f1_std": 0.0066,
+      "train_time_sec": 11.79,
+      "accuracy": 0.6863,
+      "balanced_accuracy": 0.4492,
+      "macro_f1": 0.4331,
+      "weighted_f1": 0.6934,
+      "macro_precision": 0.4246,
+      "macro_recall": 0.4492,
+      "weighted_precision": 0.7013,
+      "weighted_recall": 0.6863,
+      "roc_auc_ovr": 0.7036,
+      "severe_or_fatal_roc_auc": 0.6692,
+      "severe_recall": 0.4342,
+      "log_loss": 0.7243,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8154,
+          "recall": 0.787,
+          "f1_score": 0.8009,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.3544,
+          "recall": 0.3788,
+          "f1_score": 0.3662,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.1039,
+          "recall": 0.1818,
+          "f1_score": 0.1322,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          3591,
+          882,
+          90
+        ],
+        [
+          790,
+          511,
+          48
+        ],
+        [
+          23,
+          49,
+          16
+        ]
+      ],
+      "selection_score": 0.5301
+    },
+    {
+      "model_name": "Support Vector Machine",
+      "model_family": "Kernel",
+      "imbalance_strategy": "subsample_8k",
+      "cv_macro_f1_mean": 0.383,
+      "cv_macro_f1_std": 0.0079,
+      "train_time_sec": 132.36,
+      "accuracy": 0.6255,
+      "balanced_accuracy": 0.4174,
+      "macro_f1": 0.3972,
+      "weighted_f1": 0.6509,
+      "macro_precision": 0.4006,
+      "macro_recall": 0.4174,
+      "weighted_precision": 0.7017,
+      "weighted_recall": 0.6255,
+      "roc_auc_ovr": 0.6972,
+      "severe_or_fatal_roc_auc": 0.6664,
+      "severe_recall": 0.5595,
+      "log_loss": 0.5718,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8273,
+          "recall": 0.6645,
+          "f1_score": 0.737,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.3189,
+          "recall": 0.5308,
+          "f1_score": 0.3984,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0556,
+          "recall": 0.0568,
+          "f1_score": 0.0562,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          3032,
+          1471,
+          60
+        ],
+        [
+          608,
+          716,
+          25
+        ],
+        [
+          25,
+          58,
+          5
+        ]
+      ],
+      "selection_score": 0.5277
+    },
+    {
+      "model_name": "Logistic Regression",
+      "model_family": "Linear",
+      "imbalance_strategy": "class_weight",
+      "cv_macro_f1_mean": 0.3559,
+      "cv_macro_f1_std": 0.0027,
+      "train_time_sec": 15.97,
+      "accuracy": 0.5038,
+      "balanced_accuracy": 0.5039,
+      "macro_f1": 0.3522,
+      "weighted_f1": 0.5757,
+      "macro_precision": 0.3902,
+      "macro_recall": 0.5039,
+      "weighted_precision": 0.7069,
+      "weighted_recall": 0.5038,
+      "roc_auc_ovr": 0.6732,
+      "severe_or_fatal_roc_auc": 0.6577,
+      "severe_recall": 0.6813,
+      "log_loss": 0.9538,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8438,
+          "recall": 0.5424,
+          "f1_score": 0.6604,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.2873,
+          "recall": 0.3669,
+          "f1_score": 0.3223,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0394,
+          "recall": 0.6023,
+          "f1_score": 0.074,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          2475,
+          1204,
+          884
+        ],
+        [
+          447,
+          495,
+          407
+        ],
+        [
+          11,
+          24,
+          53
+        ]
+      ],
+      "selection_score": 0.5156
+    },
+    {
+      "model_name": "Decision Tree",
+      "model_family": "Tree",
+      "imbalance_strategy": "class_weight",
+      "cv_macro_f1_mean": 0.3492,
+      "cv_macro_f1_std": 0.0021,
+      "train_time_sec": 1.36,
+      "accuracy": 0.5052,
+      "balanced_accuracy": 0.4953,
+      "macro_f1": 0.3518,
+      "weighted_f1": 0.569,
+      "macro_precision": 0.381,
+      "macro_recall": 0.4953,
+      "weighted_precision": 0.6915,
+      "weighted_recall": 0.5052,
+      "roc_auc_ovr": 0.6214,
+      "severe_or_fatal_roc_auc": 0.625,
+      "severe_recall": 0.6479,
+      "log_loss": 0.9858,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8291,
+          "recall": 0.5378,
+          "f1_score": 0.6524,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.2684,
+          "recall": 0.3914,
+          "f1_score": 0.3185,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0457,
+          "recall": 0.5568,
+          "f1_score": 0.0844,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          2454,
+          1414,
+          695
+        ],
+        [
+          492,
+          528,
+          329
+        ],
+        [
+          14,
+          25,
+          49
+        ]
+      ],
+      "selection_score": 0.4999
+    },
+    {
+      "model_name": "Tabular ANN (Keras)",
+      "model_family": "Deep Learning",
+      "imbalance_strategy": "sqrt_class_weight",
+      "cv_macro_f1_mean": null,
+      "cv_macro_f1_std": null,
+      "train_time_sec": 12.49,
+      "accuracy": 0.7452,
+      "balanced_accuracy": 0.4127,
+      "macro_f1": 0.4125,
+      "weighted_f1": 0.7092,
+      "macro_precision": 0.4462,
+      "macro_recall": 0.4127,
+      "weighted_precision": 0.7012,
+      "weighted_recall": 0.7452,
+      "roc_auc_ovr": 0.706,
+      "severe_or_fatal_roc_auc": 0.6713,
+      "severe_recall": 0.2331,
+      "log_loss": 0.6156,
+      "per_class": {
+        "Slight": {
+          "precision": 0.7922,
+          "recall": 0.9204,
+          "f1_score": 0.8515,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.4319,
+          "recall": 0.1927,
+          "f1_score": 0.2665,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.1146,
+          "recall": 0.125,
+          "f1_score": 0.1196,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          4200,
+          315,
+          48
+        ],
+        [
+          1052,
+          260,
+          37
+        ],
+        [
+          50,
+          27,
+          11
+        ]
+      ],
+      "selection_score": 0.4929
+    },
+    {
+      "model_name": "K-Nearest Neighbors",
+      "model_family": "Instance-Based",
+      "imbalance_strategy": "smote",
+      "cv_macro_f1_mean": 0.2509,
+      "cv_macro_f1_std": 0.0072,
+      "train_time_sec": 3.3,
+      "accuracy": 0.3198,
+      "balanced_accuracy": 0.3866,
+      "macro_f1": 0.2493,
+      "weighted_f1": 0.3552,
+      "macro_precision": 0.3608,
+      "macro_recall": 0.3866,
+      "weighted_precision": 0.68,
+      "weighted_recall": 0.3198,
+      "roc_auc_ovr": 0.5768,
+      "severe_or_fatal_roc_auc": 0.5866,
+      "severe_recall": 0.8406,
+      "log_loss": 1.6071,
+      "per_class": {
+        "Slight": {
+          "precision": 0.8241,
+          "recall": 0.2352,
+          "f1_score": 0.3659,
+          "support": 4563
+        },
+        "Serious": {
+          "precision": 0.2355,
+          "recall": 0.6064,
+          "f1_score": 0.3392,
+          "support": 1349
+        },
+        "Fatal": {
+          "precision": 0.0229,
+          "recall": 0.3182,
+          "f1_score": 0.0427,
+          "support": 88
+        }
+      },
+      "confusion_matrix": [
+        [
+          1073,
+          2603,
+          887
+        ],
+        [
+          222,
+          818,
+          309
+        ],
+        [
+          7,
+          53,
+          28
+        ]
+      ],
+      "selection_score": 0.4498
+    }
+  ],
+  "deep_learning_comparison": {
+    "ann_selection_score": 0.4929,
+    "ann_macro_f1": 0.4125,
+    "best_classical_model": "LightGBM",
+    "best_classical_score": 0.5468,
+    "best_classical_macro_f1": 0.41,
+    "ann_outperforms_best_classical": false,
+    "summary": "Classical ML (LightGBM, score 0.5468, Macro-F1 0.4100) outperformed the Keras Tabular ANN (score 0.4929, Macro-F1 0.4125) on this structured STATS19 dataset."
+  }
+}

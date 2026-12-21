@@ -1,0 +1,9 @@
+[project]
+name = "rakshak-ai"
+version = "1.0.0"
+description = "AI-powered road accident severity prediction, explainable AI, and geospatial safety analytics platform."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

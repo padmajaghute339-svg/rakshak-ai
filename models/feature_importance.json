@@ -1,0 +1,402 @@
+{
+  "champion_model": "LightGBM",
+  "method": "SHAP TreeExplainer",
+  "samples_explained": 250,
+  "top_encoded_features": [
+    {
+      "feature": "speed_limit_mph",
+      "label": "Speed Limit Mph",
+      "importance": 0.14583,
+      "shap_slight": 0.12888,
+      "shap_serious": 0.0445,
+      "shap_fatal": 0.2641
+    },
+    {
+      "feature": "number_of_vehicles",
+      "label": "Number Of Vehicles",
+      "importance": 0.12518,
+      "shap_slight": 0.21781,
+      "shap_serious": 0.0325,
+      "shap_fatal": 0.12522
+    },
+    {
+      "feature": "latitude",
+      "label": "Latitude",
+      "importance": 0.10915,
+      "shap_slight": 0.11327,
+      "shap_serious": 0.06434,
+      "shap_fatal": 0.14982
+    },
+    {
+      "feature": "road_class_Unclassified",
+      "label": "Road Class Unclassified",
+      "importance": 0.10876,
+      "shap_slight": 0.01856,
+      "shap_serious": 0.02991,
+      "shap_fatal": 0.27781
+    },
+    {
+      "feature": "vehicle_manoeuvre_Going Ahead Other",
+      "label": "Vehicle Manoeuvre Going Ahead Other",
+      "importance": 0.08706,
+      "shap_slight": 0.02611,
+      "shap_serious": 0.05407,
+      "shap_fatal": 0.181
+    },
+    {
+      "feature": "driver_age_band_Unknown",
+      "label": "Driver Age Band Unknown",
+      "importance": 0.08641,
+      "shap_slight": 0.10123,
+      "shap_serious": 0.00084,
+      "shap_fatal": 0.15717
+    },
+    {
+      "feature": "driver_sex_Male",
+      "label": "Driver Sex Male",
+      "importance": 0.07144,
+      "shap_slight": 0.04737,
+      "shap_serious": 0.00388,
+      "shap_fatal": 0.16308
+    },
+    {
+      "feature": "is_night",
+      "label": "Is Night",
+      "importance": 0.06934,
+      "shap_slight": 0.02692,
+      "shap_serious": 0.01488,
+      "shap_fatal": 0.16621
+    },
+    {
+      "feature": "longitude",
+      "label": "Longitude",
+      "importance": 0.06678,
+      "shap_slight": 0.04801,
+      "shap_serious": 0.05392,
+      "shap_fatal": 0.09842
+    },
+    {
+      "feature": "junction_detail_Other Junction",
+      "label": "Junction Detail Other Junction",
+      "importance": 0.0529,
+      "shap_slight": 0.00347,
+      "shap_serious": 0.00049,
+      "shap_fatal": 0.15475
+    },
+    {
+      "feature": "junction_detail_Not at Junction",
+      "label": "Junction Detail Not At Junction",
+      "importance": 0.04911,
+      "shap_slight": 0.00892,
+      "shap_serious": 0.02321,
+      "shap_fatal": 0.11521
+    },
+    {
+      "feature": "urban_or_rural_Rural",
+      "label": "Urban Or Rural Rural",
+      "importance": 0.04654,
+      "shap_slight": 0.0368,
+      "shap_serious": 0.00648,
+      "shap_fatal": 0.09634
+    },
+    {
+      "feature": "vehicle_age_years",
+      "label": "Vehicle Age Years",
+      "importance": 0.04467,
+      "shap_slight": 0.02649,
+      "shap_serious": 0.04623,
+      "shap_fatal": 0.0613
+    },
+    {
+      "feature": "hour_cos",
+      "label": "Hour Cos",
+      "importance": 0.04208,
+      "shap_slight": 0.05471,
+      "shap_serious": 0.01311,
+      "shap_fatal": 0.05842
+    },
+    {
+      "feature": "vehicle_manoeuvre_Slowing or Stopping",
+      "label": "Vehicle Manoeuvre Slowing Or Stopping",
+      "importance": 0.03831,
+      "shap_slight": 0.01787,
+      "shap_serious": 0.00017,
+      "shap_fatal": 0.09688
+    },
+    {
+      "feature": "junction_control_Not at Junction",
+      "label": "Junction Control Not At Junction",
+      "importance": 0.0364,
+      "shap_slight": 0.05296,
+      "shap_serious": 0.00907,
+      "shap_fatal": 0.04717
+    },
+    {
+      "feature": "is_vulnerable_vehicle",
+      "label": "Is Vulnerable Vehicle",
+      "importance": 0.03528,
+      "shap_slight": 0.04944,
+      "shap_serious": 0.05292,
+      "shap_fatal": 0.00346
+    },
+    {
+      "feature": "weather_condition_Fine (No High Winds)",
+      "label": "Weather Condition Fine (No High Winds)",
+      "importance": 0.03409,
+      "shap_slight": 0.02328,
+      "shap_serious": 0.0021,
+      "shap_fatal": 0.0769
+    },
+    {
+      "feature": "weather_condition_Unknown",
+      "label": "Weather Condition Unknown",
+      "importance": 0.03068,
+      "shap_slight": 0.02142,
+      "shap_serious": 0.0,
+      "shap_fatal": 0.07063
+    },
+    {
+      "feature": "day_of_week_Wednesday",
+      "label": "Day Of Week Wednesday",
+      "importance": 0.03034,
+      "shap_slight": 0.00325,
+      "shap_serious": 0.00874,
+      "shap_fatal": 0.07904
+    },
+    {
+      "feature": "hour_sin",
+      "label": "Hour Sin",
+      "importance": 0.02637,
+      "shap_slight": 0.01418,
+      "shap_serious": 0.01158,
+      "shap_fatal": 0.05334
+    },
+    {
+      "feature": "driver_age_band_Over 75",
+      "label": "Driver Age Band Over 75",
+      "importance": 0.02602,
+      "shap_slight": 0.0353,
+      "shap_serious": 0.00297,
+      "shap_fatal": 0.03978
+    },
+    {
+      "feature": "road_type_Single Carriageway",
+      "label": "Road Type Single Carriageway",
+      "importance": 0.02588,
+      "shap_slight": 0.06332,
+      "shap_serious": 0.00268,
+      "shap_fatal": 0.01164
+    },
+    {
+      "feature": "road_type_Unknown",
+      "label": "Road Type Unknown",
+      "importance": 0.02535,
+      "shap_slight": 0.00779,
+      "shap_serious": 0.0004,
+      "shap_fatal": 0.06785
+    },
+    {
+      "feature": "day_of_week_Tuesday",
+      "label": "Day Of Week Tuesday",
+      "importance": 0.0253,
+      "shap_slight": 0.00722,
+      "shap_serious": 0.00224,
+      "shap_fatal": 0.06643
+    }
+  ],
+  "grouped_features": [
+    {
+      "feature": "vehicle_manoeuvre",
+      "label": "Vehicle Manoeuvre",
+      "importance": 0.19473
+    },
+    {
+      "feature": "driver_age_band",
+      "label": "Driver Age Band",
+      "importance": 0.17331
+    },
+    {
+      "feature": "speed_limit_mph",
+      "label": "Speed Limit Mph",
+      "importance": 0.14583
+    },
+    {
+      "feature": "road_class",
+      "label": "Road Class",
+      "importance": 0.12529
+    },
+    {
+      "feature": "number_of_vehicles",
+      "label": "Number Of Vehicles",
+      "importance": 0.12518
+    },
+    {
+      "feature": "junction_detail",
+      "label": "Junction Detail",
+      "importance": 0.12138
+    },
+    {
+      "feature": "latitude",
+      "label": "Latitude",
+      "importance": 0.10915
+    },
+    {
+      "feature": "road_type",
+      "label": "Road Type",
+      "importance": 0.10214
+    },
+    {
+      "feature": "day_of_week",
+      "label": "Day Of Week",
+      "importance": 0.08942
+    },
+    {
+      "feature": "driver_sex",
+      "label": "Driver Sex",
+      "importance": 0.08074
+    },
+    {
+      "feature": "region",
+      "label": "Region",
+      "importance": 0.07695
+    },
+    {
+      "feature": "junction_control",
+      "label": "Junction Control",
+      "importance": 0.07568
+    },
+    {
+      "feature": "weather_condition",
+      "label": "Weather Condition",
+      "importance": 0.07352
+    },
+    {
+      "feature": "is_night",
+      "label": "Is Night",
+      "importance": 0.06934
+    },
+    {
+      "feature": "longitude",
+      "label": "Longitude",
+      "importance": 0.06678
+    },
+    {
+      "feature": "urban_or_rural",
+      "label": "Urban Or Rural",
+      "importance": 0.04693
+    },
+    {
+      "feature": "vehicle_age_years",
+      "label": "Vehicle Age Years",
+      "importance": 0.04467
+    },
+    {
+      "feature": "vehicle_category",
+      "label": "Vehicle Category",
+      "importance": 0.04315
+    }
+  ],
+  "native_model_importance": [
+    {
+      "feature": "latitude",
+      "label": "Latitude",
+      "importance": 0.12051
+    },
+    {
+      "feature": "longitude",
+      "label": "Longitude",
+      "importance": 0.11026
+    },
+    {
+      "feature": "vehicle_age_years",
+      "label": "Vehicle Age Years",
+      "importance": 0.06889
+    },
+    {
+      "feature": "hour_of_day",
+      "label": "Hour Of Day",
+      "importance": 0.04333
+    },
+    {
+      "feature": "hour_cos",
+      "label": "Hour Cos",
+      "importance": 0.03603
+    },
+    {
+      "feature": "hour_sin",
+      "label": "Hour Sin",
+      "importance": 0.03389
+    },
+    {
+      "feature": "number_of_vehicles",
+      "label": "Number Of Vehicles",
+      "importance": 0.03026
+    },
+    {
+      "feature": "month",
+      "label": "Month",
+      "importance": 0.02987
+    },
+    {
+      "feature": "speed_limit_mph",
+      "label": "Speed Limit Mph",
+      "importance": 0.02799
+    },
+    {
+      "feature": "month_sin",
+      "label": "Month Sin",
+      "importance": 0.02107
+    },
+    {
+      "feature": "vehicle_manoeuvre_Going Ahead Other",
+      "label": "Vehicle Manoeuvre Going Ahead Other",
+      "importance": 0.01769
+    },
+    {
+      "feature": "month_cos",
+      "label": "Month Cos",
+      "importance": 0.01692
+    },
+    {
+      "feature": "driver_age_band_Over 75",
+      "label": "Driver Age Band Over 75",
+      "importance": 0.01671
+    },
+    {
+      "feature": "road_class_Unclassified",
+      "label": "Road Class Unclassified",
+      "importance": 0.01325
+    },
+    {
+      "feature": "driver_sex_Male",
+      "label": "Driver Sex Male",
+      "importance": 0.0109
+    },
+    {
+      "feature": "driver_age_band_Unknown",
+      "label": "Driver Age Band Unknown",
+      "importance": 0.01043
+    },
+    {
+      "feature": "is_vulnerable_vehicle",
+      "label": "Is Vulnerable Vehicle",
+      "importance": 0.00974
+    },
+    {
+      "feature": "road_type_Single Carriageway",
+      "label": "Road Type Single Carriageway",
+      "importance": 0.00915
+    },
+    {
+      "feature": "is_night",
+      "label": "Is Night",
+      "importance": 0.00902
+    },
+    {
+      "feature": "driver_age_band_26-35",
+      "label": "Driver Age Band 26-35",
+      "importance": 0.00833
+    }
+  ],
+  "causation_disclaimer": "SHAP values quantify statistical model attribution and feature correlation within the UK DfT STATS19 2023 dataset. They explain why the model adjusted its predicted probabilities, NOT direct physical causation."
+}
