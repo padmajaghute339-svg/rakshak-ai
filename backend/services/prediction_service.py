@@ -69,13 +69,19 @@ class PredictionService:
                     except Exception:
                         self.explainer = None
 
-        if ANN_MODEL_PATH.exists():
-            try:
-                from tensorflow import keras  # noqa: PLC0415
+    def _ensure_ann_loaded(self) -> bool:
+        if self.ann_model is not None:
+            return True
+        if not ANN_MODEL_PATH.exists():
+            return False
+        try:
+            from tensorflow import keras  # noqa: PLC0415
 
-                self.ann_model = keras.models.load_model(ANN_MODEL_PATH)
-            except Exception:
-                self.ann_model = None
+            self.ann_model = keras.models.load_model(ANN_MODEL_PATH)
+            return True
+        except Exception:
+            self.ann_model = None
+            return False
 
     @property
     def model_loaded(self) -> bool:
@@ -83,7 +89,7 @@ class PredictionService:
 
     @property
     def ann_loaded(self) -> bool:
-        return self.preprocessor is not None and self.ann_model is not None
+        return self.preprocessor is not None and (self.ann_model is not None or ANN_MODEL_PATH.exists())
 
     def _build_feature_row(self, req: PredictionRequest) -> pd.DataFrame:
         season = _month_to_season(req.month)
@@ -153,7 +159,7 @@ class PredictionService:
         X_raw = self._build_feature_row(req)
         X_transformed = self.preprocessor.transform(X_raw)
 
-        use_ann = req.model_choice.lower() == "ann" and self.ann_loaded
+        use_ann = req.model_choice.lower() == "ann" and self._ensure_ann_loaded()
         if use_ann:
             proba = self.ann_model.predict(X_transformed.astype(np.float32), verbose=0)[0]
             model_used = "Tabular ANN (Keras)"

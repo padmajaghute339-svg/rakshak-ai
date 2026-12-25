@@ -9,6 +9,9 @@ from backend.config import settings
 
 
 def _make_engine(url: str):
+    # Render/Heroku/Railway may supply postgres:// URIs which SQLAlchemy 2.x rejects
+    if url.startswith("postgres://"):
+        url = url.replace("postgres://", "postgresql+psycopg2://", 1)
     is_sqlite = url.startswith("sqlite")
     kwargs = {"pool_pre_ping": True}
     if is_sqlite:
