@@ -2,6 +2,13 @@
 
 An end-to-end, full-stack AI/ML platform for road accident severity prediction, explainable AI (SHAP), geospatial hotspot detection, and statistical safety analytics — trained and served on **official UK Department for Transport (DfT) STATS19 2023** real collision and vehicle records.
 
+## Live Deployment
+- **Frontend (React + Render Static Site):** https://rakshak-ai-e0kd.onrender.com
+- **Backend API (FastAPI + Docker on Render):** https://rakshak-ai-backend-1vxq.onrender.com
+- **Interactive API Docs (Swagger):** https://rakshak-ai-backend-1vxq.onrender.com/docs
+- **Health Check:** https://rakshak-ai-backend-1vxq.onrender.com/api/health
+- **Database:** Managed PostgreSQL (`rakshak-postgres` on Render)
+
 ## Architecture & Technology Stack
 - **Frontend:** React 19, TypeScript, Tailwind CSS v4, Framer Motion, Lucide React, Recharts, Plotly.js, React Router, Axios
 - **Backend:** Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2, REST APIs, PostgreSQL (`psycopg2-binary`), ReportLab PDF reports, JWT + bcrypt auth
