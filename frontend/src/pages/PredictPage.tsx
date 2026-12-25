@@ -259,7 +259,7 @@ export function PredictPage() {
               <label className="block text-xs font-medium text-slate-300 mb-1.5">Latitude (UK)</label>
               <input
                 type="number"
-                step="0.001"
+                step="any"
                 min={49.5}
                 max={61.5}
                 value={form.latitude}
@@ -272,7 +272,7 @@ export function PredictPage() {
               <label className="block text-xs font-medium text-slate-300 mb-1.5">Longitude (UK)</label>
               <input
                 type="number"
-                step="0.001"
+                step="any"
                 min={-8.5}
                 max={2.5}
                 value={form.longitude}
