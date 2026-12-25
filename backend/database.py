@@ -9,9 +9,11 @@ from backend.config import settings
 
 
 def _make_engine(url: str):
-    # Render/Heroku/Railway may supply postgres:// URIs which SQLAlchemy 2.x rejects
+    # SQLAlchemy 2.1+ defaults postgresql:// to psycopg (v3); force installed psycopg2 driver
     if url.startswith("postgres://"):
         url = url.replace("postgres://", "postgresql+psycopg2://", 1)
+    elif url.startswith("postgresql://"):
+        url = url.replace("postgresql://", "postgresql+psycopg2://", 1)
     is_sqlite = url.startswith("sqlite")
     kwargs = {"pool_pre_ping": True}
     if is_sqlite:
